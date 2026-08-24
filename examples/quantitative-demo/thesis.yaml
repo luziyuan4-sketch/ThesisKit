@@ -1,0 +1,21 @@
+project:
+  name: "数字化能力与企业创新绩效"
+  type: "quantitative"
+  language: "zh-CN"
+
+research_questions:
+  - id: "RQ1"
+    text: "数字化能力是否会影响企业创新绩效？"
+
+hypotheses:
+  - id: "H1"
+    text: "数字化能力越强，企业创新绩效越高。"
+    variables: ["digital_capability", "innovation_performance"]
+
+methods:
+  design: "面板数据回归"
+  data_source: "公开企业年度数据"
+
+evidence:
+  required_fields: ["source", "claim", "location"]
+  citation_policy: "每个关键结论必须关联至少一条证据"

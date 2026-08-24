@@ -1,0 +1,19 @@
+project:
+  name: "生成式 AI 对组织学习的影响：文献综述示例"
+  type: "literature-review"
+  language: "zh-CN"
+
+research_questions:
+  - id: "RQ1"
+    text: "现有研究如何解释生成式 AI 对组织学习的影响？"
+  - id: "RQ2"
+    text: "现有研究在哪些理论、方法或情境上存在不足？"
+
+methods:
+  design: "主题型文献综述"
+  data_source: "公开学术文献"
+  inclusion_rule: "记录研究对象、方法、主要结论与局限"
+
+evidence:
+  required_fields: ["source", "claim", "location"]
+  citation_policy: "研究缺口必须由多篇文献的比较支持"
