@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesiskit"
+version = "0.1.0"
+description = "面向毕业论文的可审计 AI 研究工作流工具"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["PyYAML>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+thesiskit = "thesiskit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["thesiskit*"]
+exclude = ["tests*", "evals*", "examples*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
